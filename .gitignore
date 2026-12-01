@@ -1,0 +1,5 @@
+# pilot corpus - not for publication (see conversation)
+results/val.jsonl
+results/train.jsonl
+# audit key — not to be read before the audit is complete
+results/AUDIT_key.json
